@@ -125,3 +125,4 @@ date (KST) is missing — run automatically via launchd, or by hand.
 2026-12-22 | auto
 2026-12-23 | auto
 2026-12-24 | auto
+2026-12-25 | auto
